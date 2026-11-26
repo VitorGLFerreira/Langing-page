@@ -1,7 +1,7 @@
 // ===== CONFIGURAÇÃO =====
 // Cole aqui a URL do App da Web gerada no Google Apps Script.
 // Enquanto estiver vazia, a página funciona em MODO TESTE (mostra os dados no console).
-const URL_APPS_SCRIPT = "";
+const URL_APPS_SCRIPT = "https://script.google.com/macros/s/AKfycbzbQCZk73jN_w8vYw5vYA1_w8yQQAexOyTt6t8ZmzSGcJqb3m7M6mp8dAoh6drIEqKu/exec";
 
 // ===== Captcha de soma simples =====
 const a = Math.floor(Math.random() * 9) + 1;
