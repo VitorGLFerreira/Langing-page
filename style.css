@@ -1,0 +1,118 @@
+/* ===== IDENTIDADE VISUAL AGROVEX ===== */
+:root {
+  --fundo: #0B0F0D;
+  --painel: #111916;
+  --verde: #14AE5C;
+  --verde-escuro: #2E7D32;
+  --verde-claro: #A7F3D0;
+  --amarelo: #F4C430;
+  --texto: #E8EFEA;
+  --texto-suave: #9BAAA1;
+  --linha: rgba(20, 174, 92, .35);
+  --raio: 14px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Roboto', sans-serif; color: var(--texto); background: var(--fundo); line-height: 1.6; }
+h1, h2, h3, button, .btn, .selo, label { font-family: 'Montserrat', sans-serif; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+a { color: var(--verde); }
+:focus-visible { outline: 2px solid var(--amarelo); outline-offset: 2px; }
+
+/* ===== TOPO ===== */
+.topo { padding: 16px 0; border-bottom: 1px solid var(--linha); }
+.topo-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.marca { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; font: 700 1.6rem 'Montserrat', sans-serif; }
+.marca img { height: 56px; width: auto; display: block; }
+.slogan { font-family: 'Montserrat', sans-serif; font-weight: 500; color: var(--texto-suave); font-size: .95rem; }
+.slogan b { color: var(--verde); font-weight: 500; }
+
+/* ===== HERO ===== */
+.hero {
+  background:
+    linear-gradient(90deg, var(--fundo) 0%, rgba(11,15,13,.88) 45%, rgba(11,15,13,.6) 100%),
+    var(--foto) center / cover no-repeat;
+  padding: 56px 0 72px;
+  border-bottom: 1px solid var(--linha);
+}
+.hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 44px; align-items: center; }
+.selo { display: inline-block; background: var(--verde-escuro); color: #fff; font-size: .8rem; font-weight: 700; padding: 5px 14px; border-radius: 20px; margin-bottom: 16px; border: 1px solid var(--verde); }
+.selo.amarelo { background: transparent; color: var(--amarelo); border-color: var(--amarelo); }
+.hero h1 { font-size: 2.5rem; line-height: 1.15; font-weight: 800; margin-bottom: 16px; }
+.hero h1 span { color: var(--verde); }
+.hero-texto > p { font-size: 1.1rem; color: var(--texto); margin-bottom: 22px; max-width: 52ch; }
+.lista { list-style: none; }
+.lista li { padding-left: 32px; position: relative; margin-bottom: 10px; }
+.lista li::before { content: "✓"; position: absolute; left: 0; top: 1px; width: 22px; height: 22px; border-radius: 6px; border: 1.5px solid var(--verde); color: var(--verde); font-size: .8rem; font-weight: 700; display: grid; place-items: center; }
+
+/* ===== FORMULÁRIO ===== */
+.card { background: rgba(17,25,22,.94); border: 1.5px solid var(--verde); border-radius: 18px; padding: 30px; box-shadow: 0 0 40px rgba(20,174,92,.18); }
+.card h2 { font-size: 1.3rem; margin-bottom: 6px; }
+.card .sub { font-size: .9rem; color: var(--texto-suave); margin-bottom: 18px; }
+label { display: block; font-size: .85rem; font-weight: 700; margin-bottom: 4px; }
+input[type=text], input[type=email], input[type=tel], input[type=number] {
+  width: 100%; padding: 12px 14px; border: 1.5px solid #2a3a32; border-radius: 10px; font: inherit; margin-bottom: 14px;
+  background: var(--fundo); color: var(--texto);
+}
+input::placeholder { color: #5f6f66; }
+input:focus { outline: none; border-color: var(--verde); }
+.captcha { display: flex; align-items: center; gap: 10px; }
+.captcha span { font-weight: 700; white-space: nowrap; margin-bottom: 14px; }
+.lgpd { display: flex; gap: 8px; align-items: flex-start; font-size: .8rem; color: var(--texto-suave); margin-bottom: 16px; }
+.lgpd input { margin-top: 4px; accent-color: var(--verde); }
+.lgpd label { font-weight: 400; font-family: 'Roboto', sans-serif; margin: 0; }
+button, .btn {
+  width: 100%; padding: 14px; border: none; border-radius: 10px; background: var(--verde); color: #04130b;
+  font-weight: 800; font-size: 1rem; cursor: pointer; text-align: center; text-decoration: none; display: block;
+  transition: filter .15s;
+}
+button:hover, .btn:hover { filter: brightness(1.1); }
+button:disabled { opacity: .6; cursor: wait; }
+.erro { color: #ff8a80; font-size: .85rem; margin-bottom: 12px; min-height: 1.2em; }
+
+/* Honeypot: campo escondido que só robôs preenchem */
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+.sucesso { display: none; text-align: center; }
+.sucesso .icone { width: 60px; height: 60px; margin: 0 auto 10px; border-radius: 50%; border: 2px solid var(--verde); color: var(--verde); font-size: 1.9rem; display: grid; place-items: center; }
+.sucesso p { margin: 10px 0 18px; color: var(--texto-suave); }
+
+/* ===== DICAS ===== */
+.dicas { padding: 64px 0; }
+.titulo-secao { text-align: center; font-size: 1.7rem; font-weight: 800; margin-bottom: 34px; }
+.grid5 { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
+.item { grid-column: span 2; background: var(--painel); border: 1px solid var(--linha); border-radius: var(--raio); padding: 22px; }
+.item:nth-child(4) { grid-column: 2 / span 2; }
+.item:nth-child(5) { grid-column: 4 / span 2; }
+.item h3 { font-size: 1rem; margin-bottom: 8px; color: var(--verde); }
+.item p { font-size: .93rem; color: var(--texto-suave); }
+.bonus { text-align: center; margin-top: 26px; color: var(--amarelo); font-family: 'Montserrat', sans-serif; font-weight: 500; }
+
+/* ===== OFERTA ===== */
+.oferta { padding: 64px 0; background: var(--painel); border-top: 1px solid var(--linha); border-bottom: 1px solid var(--linha); }
+.oferta-in { display: grid; grid-template-columns: 1.3fr .7fr; gap: 40px; align-items: center; }
+.oferta h2 { font-size: 1.9rem; font-weight: 800; line-height: 1.2; margin-bottom: 14px; }
+.oferta p { color: var(--texto-suave); margin-bottom: 22px; }
+.oferta strong { color: var(--texto); }
+.btn-zap { display: inline-block; width: auto; padding: 14px 28px; background: var(--amarelo); }
+.specs { list-style: none; display: grid; gap: 12px; }
+.specs li { border: 1px solid var(--linha); border-radius: var(--raio); padding: 14px 18px; color: var(--texto-suave); font-size: .9rem; }
+.specs b { display: block; color: var(--verde); font: 800 1.35rem 'Montserrat', sans-serif; }
+
+/* ===== SOBRE ===== */
+.sobre { padding: 64px 0; text-align: center; }
+.sobre p { max-width: 650px; margin: 0 auto 16px; }
+.contatos { color: var(--texto-suave); font-size: .92rem; }
+
+footer { border-top: 1px solid var(--linha); color: var(--texto-suave); text-align: center; padding: 24px 0; font-size: .85rem; }
+
+@media (max-width: 860px) {
+  .hero-grid, .oferta-in { grid-template-columns: 1fr; }
+  .hero { padding-top: 32px; }
+  .hero h1 { font-size: 1.85rem; }
+  .slogan { display: none; }
+  .grid5 { grid-template-columns: 1fr; }
+  .item, .item:nth-child(4), .item:nth-child(5) { grid-column: auto; }
+  .btn-zap { display: block; width: 100%; }
+}
